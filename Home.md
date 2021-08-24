@@ -18,7 +18,7 @@ using sed for replace newline ```\n``` with ```")\n("``` into new file (i like t
 sed ':a;N;$!ba;s/\n/")\n("/g' count_01_2020.txt > temp.txt
 ```
 
-find -mtime -9 -type f | xargs perl -pi -e 's/ version 2.0/ version 2.1/g'
-
+another option:
+```
 grepp -rl 'fdxd_' ./ | xargs perl -pi -e 's/fdxd_/shpd_/g'
-
+```
